@@ -1,14 +1,14 @@
-# zipercent
+# Ziper
 
 ### “이 요청, 원래 계약에 포함돼 있었나요?”
 
-**zipercent는 SI 프로젝트의 변경 요청을 계약 근거로 검토하고, 추가 공수·비용 산정부터 고객 합의와 정산까지 연결하는 AI 기반 변경 관리 서비스입니다.**
+**Ziper는 SI 프로젝트의 변경 요청을 계약 근거로 검토하고, 추가 공수·비용 산정부터 고객 합의와 정산까지 연결하는 AI 기반 변경 관리 서비스입니다.**
 
 메일·회의로 들어온 요청을 항목으로 정리하고, 계약서·명세서에서 판단 근거를 찾습니다. PM은 AI 제안을 검토한 뒤 변경의 범위와 영향을 결정합니다. 결정된 내용은 제안·합의·실행·청구 이력으로 이어집니다.
 
 > **흩어진 요청을 모으고 → AI가 근거와 영향을 정리하고 → 사람이 검토·합의하고 → 실행과 금액을 추적합니다.**
 
-[서비스 바로가기](https://zipercent.cloud) · [Frontend](https://github.com/Weave-B2B/weave-frontend) · [Backend MSA](https://github.com/Weave-B2B/weave-msa) · [AI Agent](https://github.com/Weave-B2B/weave-ai-agent)
+[서비스 바로가기](https://zipercent.cloud) · [Frontend](https://github.com/Weave-B2B/weave-frontend) · [Backend MSA](https://github.com/Weave-B2B/weave-msa) · [AI Agent](https://github.com/Weave-B2B/weave-ai-agent) · [Infra](https://github.com/Weave-B2B/weave-infra)
 
 <br>
 
@@ -16,7 +16,7 @@
 
 프로젝트가 진행되면 최초 계약 이후에도 요청이 계속 들어옵니다. 하지만 요청, 계약 문서, 견적과 협의 내용은 서로 다른 곳에 남기 쉽습니다.
 
-| 현장에서 겪는 문제 | zipercent에서 연결하는 정보 |
+| 현장에서 겪는 문제 | Ziper에서 연결하는 정보 |
 | --- | --- |
 | 메일·회의에 요청이 흩어짐 | 원문·첨부·담당자·질문·답변을 요청별로 관리 |
 | 계약 범위인지 판단하기 어려움 | 기준선 문서와 인용 근거를 바탕으로 범위 검토 |
@@ -241,7 +241,7 @@ CI·테스트 → ECR 이미지 → Git 배포 설정 갱신 → Argo CD → 준
 | [weave-frontend](https://github.com/Weave-B2B/weave-frontend) | 화면과 사용자 흐름 |
 | [weave-msa](https://github.com/Weave-B2B/weave-msa) | 백엔드 서비스와 API 계약 |
 | [weave-ai-agent](https://github.com/Weave-B2B/weave-ai-agent) | AI 분석·오케스트레이션·색인·검색 |
-| weave-infra · 비공개 | AWS·Kubernetes·배포·관측·데이터 보호 |
+| [weave-infra](https://github.com/Weave-B2B/weave-infra) | AWS·Kubernetes·배포·관측·데이터 보호 |
 
 <details>
 <summary>AI·백엔드 구현 더 보기</summary>
@@ -261,9 +261,9 @@ CI·테스트 → ECR 이미지 → Git 배포 설정 갱신 → Argo CD → 준
 | --- | --- | --- |
 | 임종석 | [@JS-designer00](https://github.com/JS-designer00) | Product Design |
 | 신수민 | [@tlstnals5213-dotcom](https://github.com/tlstnals5213-dotcom) | Product Design |
-| 선승규 | [@AD-SKS](https://github.com/AD-SKS) | 생성형 AI |
-| 고수연 | [@KoSuyeon](https://github.com/KoSuyeon) | 생성형 AI |
-| 임기민 | [@kiminlim](https://github.com/kiminlim) | 생성형 AI |
+| 선승규 | [@AD-SKS](https://github.com/AD-SKS) | Generative AI |
+| 고수연 | [@KoSuyeon](https://github.com/KoSuyeon) | Generative AI |
+| 임기민 | [@kiminlim](https://github.com/kiminlim) | Generative AI |
 | 이석현 | [@seokhyeon2356](https://github.com/seokhyeon2356) | Cloud Native |
 | 김태민 | [@ki33i](https://github.com/ki33i) | Cloud Native  |
 | 남서현 | [@DOOYEE0709](https://github.com/DOOYEE0709) | Cloud Native |
